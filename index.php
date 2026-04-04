@@ -18,6 +18,7 @@ include 'db.php';
         
         <h2>ESTUDIANTES</h2>
         <h3>Bienvenidos al SSA, estos son los estudiantes de informatica</h3>
+        <div class="position-relative">
         <table border="1">
             <thead>
                 <tr>
@@ -44,14 +45,17 @@ include 'db.php';
                         <td><?php echo $fila ['direccion']; ?></td>
                         <td><?php echo $fila ['carrera']; ?></td>
                         <td>
-                            <a href="">Editar</a>
-                            <a href="eliminar.php?idEliminar=<?php echo $fila['RU'];?>">Eliminar</a>
+                            <a href="editar.php?idEditar=<?php echo $fila['RU'];?>" class="btn btn-primary">Editar</a>
+                            <a href="eliminar.php?idEliminar=<?php echo $fila['RU'];?> " class="btn btn-danger">Eliminar</a>
+                           
                         </td>
                     </tr>
                 <?php } ?>
                 
             </tbody>
         </table>
+        </div>
+    
     </body>
 
 </html>
